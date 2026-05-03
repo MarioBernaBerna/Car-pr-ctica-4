@@ -1,0 +1,8 @@
+/home/marito/Desktop/Universidad/CAR/P4/source/Car-pr-ctica-4/build/CMakeFiles/edit_cache.dir
+/home/marito/Desktop/Universidad/CAR/P4/source/Car-pr-ctica-4/build/CMakeFiles/rebuild_cache.dir
+/home/marito/Desktop/Universidad/CAR/P4/source/Car-pr-ctica-4/build/src_openMP/CMakeFiles/detect.dir
+/home/marito/Desktop/Universidad/CAR/P4/source/Car-pr-ctica-4/build/src_openMP/CMakeFiles/edit_cache.dir
+/home/marito/Desktop/Universidad/CAR/P4/source/Car-pr-ctica-4/build/src_openMP/CMakeFiles/rebuild_cache.dir
+/home/marito/Desktop/Universidad/CAR/P4/source/Car-pr-ctica-4/build/src_openMP/utils/CMakeFiles/utils.dir
+/home/marito/Desktop/Universidad/CAR/P4/source/Car-pr-ctica-4/build/src_openMP/utils/CMakeFiles/edit_cache.dir
+/home/marito/Desktop/Universidad/CAR/P4/source/Car-pr-ctica-4/build/src_openMP/utils/CMakeFiles/rebuild_cache.dir
